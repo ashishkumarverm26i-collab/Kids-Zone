@@ -1,0 +1,723 @@
+/* ===============================
+   1. GLOBAL & SHARED STYLES
+   =============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1e1b4b 0%, #312e81 50%, #0f172a 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 15px;
+}
+
+.app-container {
+    width: 100%;
+    max-width: 420px;
+    background-color: #faf7ef;
+    border-radius: 28px;
+    padding: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.hidden {
+    display: none;
+}
+
+/* Inner Pages Header (Alphabets, Numbers, Spellings, Maths, Tables, Poems) */
+.page-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.page-header h2 {
+    color: #14452f;
+    font-size: 22px;
+}
+
+.back-btn {
+    background: #14452f;
+    color: #ffffff;
+    padding: 7px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+.header-btns {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Shared Pastel Colors (Alphabets, Numbers, Spellings cards ke liye) */
+.c-yellow {
+    background-color: #fff2b2;
+}
+
+.c-blue {
+    background-color: #c2ebff;
+}
+
+.c-green {
+    background-color: #ccf5cc;
+}
+
+.c-peach {
+    background-color: #ffd8b5;
+}
+
+.c-purple {
+    background-color: #ebd6ff;
+}
+
+.c-pink {
+    background-color: #ffd6e5;
+}
+
+/* ===============================
+   2. HOME PAGE (index.html)
+   =============================== */
+.home-app {
+    font-family: 'Fredoka', 'Segoe UI', sans-serif;
+    background-color: #f8f5eb;
+}
+
+.top-bar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.brand-title {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 25px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+}
+
+.duck-logo {
+    font-size: 28px;
+}
+
+.text-kids {
+    color: #241954;
+}
+
+.text-zone {
+    color: #0e8a63;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.star-pill {
+    background-color: #ffe584;
+    color: #241954;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 20px;
+}
+
+.admin-pill {
+    background-color: #ffffff;
+    color: #241954;
+    border: 2px solid #241954;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    transition: transform 0.15s ease;
+}
+
+.admin-pill:active {
+    transform: scale(0.95);
+}
+
+/* Hero Banner */
+.hero-banner-img {
+    background-image: url("images/hero-banner.png");
+    background-size: cover;
+    background-position: right center;
+    border-radius: 22px;
+    padding: 26px 18px;
+    margin-bottom: 20px;
+    min-height: 155px;
+    display: flex;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.18);
+}
+
+.hero-left h2 {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffffff;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+    margin-bottom: 10px;
+}
+
+.start-abc-btn {
+    display: inline-block;
+    background-color: #3d2c7a;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+    padding: 9px 18px;
+    border-radius: 25px;
+    box-shadow: 0 4px 0 #241954;
+    transition: transform 0.15s ease;
+}
+
+.start-abc-btn:active {
+    transform: translateY(2px);
+    box-shadow: 0 2px 0 #241954;
+}
+
+.section-heading {
+    font-size: 22px;
+    font-weight: 700;
+    color: #241954;
+    margin-bottom: 14px;
+}
+
+/* Home 2x3 Image Cards Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.menu-card-img {
+    border-radius: 22px;
+    padding: 12px 10px 14px;
+    text-align: center;
+    text-decoration: none;
+    display: block;
+    color: #ffffff;
+    transition: transform 0.15s ease;
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.14);
+}
+
+.menu-card-img:active {
+    transform: scale(0.95);
+}
+
+.menu-card-img img {
+    width: 100%;
+    height: 105px;
+    object-fit: cover;
+    border-radius: 15px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.menu-card-img h4 {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.menu-card-img p {
+    font-size: 12px;
+    font-weight: 600;
+    opacity: 0.92;
+}
+
+/* Rich Dark-Vibrant Card Colors */
+.card-d-yellow {
+    background-color: #d97706;
+    border-bottom: 4px solid #b45309;
+}
+
+.card-d-blue {
+    background-color: #1d6fa5;
+    border-bottom: 4px solid #15537c;
+}
+
+.card-d-green {
+    background-color: #15805d;
+    border-bottom: 4px solid #0f5c43;
+}
+
+.card-d-peach {
+    background-color: #e07a47;
+    border-bottom: 4px solid #bd5f31;
+}
+
+.card-d-purple {
+    background-color: #5b2d90;
+    border-bottom: 4px solid #411e69;
+}
+
+.card-d-pink {
+    background-color: #d65a73;
+    border-bottom: 4px solid #b24158;
+}
+
+/* ===============================
+   3. ALPHABETS PAGE (alphabets.html)
+   =============================== */
+.az-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+}
+
+.az-card {
+    position: relative;
+    border-radius: 20px;
+    padding: 30px 12px 18px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.az-card:active {
+    transform: scale(0.95);
+}
+
+.az-letter {
+    position: absolute;
+    top: 10px;
+    left: 14px;
+    font-size: 28px;
+    font-weight: 800;
+    color: #14452f;
+}
+
+.az-emoji {
+    font-size: 64px;
+    margin: 12px 0 8px;
+    display: block;
+}
+
+.az-word {
+    font-size: 21px;
+    font-weight: 700;
+    color: #14452f;
+}
+
+/* ===============================
+   4. NUMBERS PAGE (numbers.html)
+   =============================== */
+.num-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+.num-card {
+    border-radius: 16px;
+    padding: 16px 6px;
+    text-align: center;
+    font-size: 24px;
+    font-weight: 800;
+    color: #14452f;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.num-card:active {
+    transform: scale(0.92);
+}
+
+/* ===============================
+   5. SPELLINGS PAGE (spellings.html)
+   =============================== */
+.spell-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.spell-card {
+    border-radius: 18px;
+    padding: 16px 10px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.spell-card:active {
+    transform: scale(0.95);
+}
+
+.spell-num {
+    font-size: 28px;
+    font-weight: 800;
+    color: #14452f;
+}
+
+.spell-word {
+    font-size: 16px;
+    font-weight: 700;
+    color: #14452f;
+    margin-top: 4px;
+}
+
+.spell-hindi {
+    font-size: 15px;
+    font-weight: 600;
+    color: #b45309;
+    margin-top: 2px;
+}
+
+/* ===============================
+   6. MATHS FUN PAGE (maths.html)
+   =============================== */
+.math-score-bar {
+    background-color: #fff2b2;
+    color: #b45309;
+    font-size: 18px;
+    font-weight: 800;
+    padding: 10px 14px;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.mute-btn {
+    background-color: #ffffff;
+    color: #14452f;
+    border: 2px solid #d97706;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.math-ops {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.op-btn {
+    padding: 12px;
+    font-size: 24px;
+    font-weight: 800;
+    border: none;
+    border-radius: 14px;
+    background-color: #ede6d3;
+    color: #14452f;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.op-btn.active {
+    background-color: #14452f;
+    color: #ffffff;
+}
+
+.op-btn:active {
+    transform: scale(0.95);
+}
+
+.math-box {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 24px 18px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.q-counter {
+    font-size: 14px;
+    font-weight: 700;
+    color: #64748b;
+    margin-bottom: 6px;
+}
+
+.math-question {
+    font-size: 40px;
+    font-weight: 800;
+    color: #14452f;
+    margin-bottom: 18px;
+}
+
+.math-input {
+    width: 100%;
+    padding: 14px;
+    font-size: 24px;
+    font-weight: 700;
+    text-align: center;
+    border: 2px solid #cbd5e1;
+    border-radius: 14px;
+    margin-bottom: 16px;
+    outline: none;
+}
+
+.math-input:focus {
+    border-color: #14452f;
+}
+
+.math-actions {
+    display: flex;
+    gap: 10px;
+}
+
+.math-btn {
+    flex: 1;
+    padding: 12px 6px;
+    font-size: 16px;
+    font-weight: 700;
+    border: none;
+    border-radius: 14px;
+    cursor: pointer;
+    color: #ffffff;
+}
+
+.check-btn {
+    background-color: #16a34a;
+}
+
+.skip-btn {
+    background-color: #64748b;
+}
+
+.math-result {
+    margin-top: 16px;
+    font-size: 20px;
+    font-weight: 800;
+    min-height: 28px;
+}
+
+.q-palette {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.q-num-btn {
+    padding: 8px;
+    border-radius: 10px;
+    border: 2px solid #cbd5e1;
+    background-color: #f8fafc;
+    font-size: 15px;
+    font-weight: 700;
+    color: #14452f;
+    cursor: pointer;
+}
+
+.q-num-btn.current {
+    border-color: #14452f;
+    background-color: #fff2b2;
+}
+
+.q-num-btn.correct {
+    background-color: #16a34a;
+    color: #ffffff;
+    border-color: #16a34a;
+}
+
+.q-num-btn.wrong {
+    background-color: #dc2626;
+    color: #ffffff;
+    border-color: #dc2626;
+}
+
+.q-num-btn.skipped {
+    background-color: #94a3b8;
+    color: #ffffff;
+    border-color: #94a3b8;
+}
+
+.submit-test-btn {
+    width: 100%;
+    margin-top: 16px;
+    padding: 12px;
+    font-size: 17px;
+    font-weight: 800;
+    border: none;
+    border-radius: 14px;
+    background-color: #14452f;
+    color: #ffffff;
+    cursor: pointer;
+}
+
+/* ===============================
+   7. TABLES PAGE (tables.html)
+   =============================== */
+.table-selector {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+    margin-bottom: 18px;
+}
+
+.t-num-btn {
+    padding: 10px 4px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ede6d3;
+    color: #14452f;
+    font-size: 16px;
+    font-weight: 800;
+    cursor: pointer;
+    transition: transform 0.15s ease;
+}
+
+.t-num-btn.active {
+    background-color: #14452f;
+    color: #ffffff;
+}
+
+.t-num-btn:active {
+    transform: scale(0.92);
+}
+
+.table-box {
+    background-color: #ffffff;
+    border-radius: 20px;
+    padding: 18px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.table-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 14px;
+}
+
+.table-top h3 {
+    font-size: 20px;
+    color: #14452f;
+}
+
+.listen-all-btn {
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    padding: 7px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.table-rows {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.table-row {
+    background-color: #f4f1ea;
+    color: #14452f;
+    font-size: 20px;
+    font-weight: 700;
+    padding: 10px 16px;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.table-row:active {
+    transform: scale(0.97);
+    background-color: #ebd6ff;
+}
+
+/* ===============================
+   8. POEMS & VIDEOS PAGE (poems.html)
+   =============================== */
+.poem-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.p-tab {
+    padding: 9px;
+    border: none;
+    border-radius: 12px;
+    background-color: #ede6d3;
+    color: #14452f;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.p-tab.active {
+    background-color: #14452f;
+    color: #ffffff;
+}
+
+.poems-list {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.poem-card {
+    background-color: #ffffff;
+    border-radius: 18px;
+    padding: 16px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.poem-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+}
+
+.poem-card h3 {
+    font-size: 17px;
+    color: #14452f;
+}
+
+.poem-text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #3f4e45;
+    font-weight: 600;
+}
+
+.listen-btn {
+    background-color: #f97316;
+    color: #ffffff;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.video-wrap {
+    margin-top: 10px;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.video-wrap iframe {
+    width: 100%;
+    height: 200px;
+    border: none;
+    display: block;
+}

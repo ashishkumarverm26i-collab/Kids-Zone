@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poems &amp; Videos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+    <header class="page-header">
+        <h2>📚 Poems &amp; Videos</h2>
+        <div class="header-btns">
+            <button type="button" id="mute-btn" class="mute-btn">🔊 On</button>
+            <a href="index.html" class="back-btn"> Back</a>
+        </div>
+    </header>
+
+        <div class="poem-tabs">
+            <button class="p-tab active" data-filter="all">All</button>
+            <button class="p-tab" data-filter="poem">📖 Poems</button>
+            <button class="p-tab" data-filter="video">🎬 Videos</button>
+        </div>
+
+        <main id="poems-list" class="poems-list"></main>
+    </div>
+
+    <script src="poems.js"></script>
+</body>
+
+</html>

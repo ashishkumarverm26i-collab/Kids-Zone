@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tables 1 to 20</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+    <header class="page-header">
+        <h2>🏖️ Tables (1–20)</h2>
+        <div class="header-btns">
+            <button type="button" id="mute-btn" class="mute-btn">🔊 On</button>
+            <a href="index.html" class="back-btn"> Back</a>
+        </div>
+    </header>
+        <!-- 1 se 20 tak number select karne ke buttons -->
+        <div id="table-selector" class="table-selector"></div>
+
+        <!-- Selected Table ka Box -->
+        <main class="table-box">
+            <div class="table-top">
+                <h3 id="table-title">Table of 2</h3>
+                <button type="button" id="listen-all-btn" class="listen-all-btn">🔊 Reading</button>
+            </div>
+
+            <!-- Yahan JS se 10 lines aayengi -->
+            <div id="table-rows" class="table-rows"></div>
+        </main>
+    </div>
+
+    <script src="tables.js"></script>
+</body>
+
+</html>

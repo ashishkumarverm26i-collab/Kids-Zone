@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maths Fun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header class="page-header">
+            <h2>⭐ Maths Fun</h2>
+            <a href="index.html" class="back-btn"> Back</a>
+        </header>
+
+        <div class="math-score-bar">
+            <span id="math-score">⭐ Stars: 0</span>
+            <button type="button" id="mute-btn" class="mute-btn">🔊  On</button>
+        </div>
+
+        <div class="math-ops">
+            <button class="op-btn active" data-op="+">+</button>
+            <button class="op-btn" data-op="-">−</button>
+            <button class="op-btn" data-op="*">×</button>
+            <button class="op-btn" data-op="/">÷</button>
+        </div>
+
+        <main id="quiz-area" class="math-box">
+            <div id="q-counter" class="q-counter">Question 1 of 10</div>
+            <div id="math-question" class="math-question">4 + 3 = ?</div>
+
+            <form id="math-form">
+                <input type="number" id="math-input" class="math-input" placeholder="Answer likho" required>
+
+                <div class="math-actions">
+                    <button type="submit" id="check-btn" class="math-btn check-btn">Check ✓</button>
+                    <button type="button" id="skip-btn" class="math-btn skip-btn">Skip ⏭</button>
+                </div>
+            </form>
+
+            <p id="math-result" class="math-result"></p>
+
+            <div id="q-palette" class="q-palette"></div>
+
+            <button type="button" id="submit-test-btn" class="submit-test-btn">Submit Test ✅</button>
+        </main>
+
+        <section id="final-result" class="math-box hidden">
+            <h2 style="color: #14452f; margin-bottom: 10px;">🏆 Test Complete!</h2>
+            <p id="final-score-text" style="font-size: 22px; font-weight: 800; color: #16a34a; margin-bottom: 8px;"></p>
+            <p id="final-details" style="font-size: 16px; color: #3f4e45; margin-bottom: 18px;"></p>
+            <button type="button" id="restart-btn" class="submit-test-btn">Play Again 🔄</button>
+        </section>
+    </div>
+
+    <script src="maths.js"></script>
+</body>
+
+</html>
